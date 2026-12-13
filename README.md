@@ -8,13 +8,6 @@ Data Analyst | Data Scientist | AI/ML Enthusiast | Data Engineer
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;MERN+Stack+Developer;AI%2FML+Enthusiast;Problem+Solver;Building+Scalable+Applications&center=true&width=650&height=45">
 </p>
 
-<p align="center">
-  <img 
-    src="https://camo.githubusercontent.com/c467199e55326b2d77006db0f8c94f4e68a9909e24e027777a9d08664abca1e7/68747470733a2f2f6d656469612e74656e6f722e636f6d2f595a506e477550655a763841414141642f636f64696e672e676966"
-    width="500"
-  />
-</p>
-
 ---
 
 # ⚡ Technologies & Tools
