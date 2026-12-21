@@ -1,11 +1,11 @@
 <h1 align="center">Hey 👋, I'm Vatsal Gajera</h1>
 
 <h3 align="center">
-Data Analyst | Data Scientist | AI/ML Enthusiast | Data Engineer
+Data Analyst | Data Scientist | Data Engineer | AI/ML Enthusiast
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;MERN+Stack+Developer;AI%2FML+Enthusiast;Problem+Solver;Building+Scalable+Applications&center=true&width=650&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;AI%2FML+Enthusiast;Building+Scalable+Applications&center=true&width=650&height=45">
 </p>
 
 ---
