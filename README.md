@@ -1,12 +1,20 @@
 <h1 align="center">Hey 👋, I'm Vatsal Gajera</h1>
 
 <h3 align="center">
-Data Analyst | Data Scientist | Data Engineer | AI/ML Enthusiast
+Full-Stack Developer (Next.js &amp; PostgreSQL) | Data Scientist | Data Analyst | AI/ML Enthusiast
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;AI%2FML+Enthusiast;Building+Scalable+Applications&center=true&width=650&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer+(Next.js+%2B+PostgreSQL);Data+Science+%26+AI%2FML+Enthusiast;Building+Scalable+Web+Applications&center=true&width=680&height=45" />
 </p>
+
+---
+
+# 🚀 Featured Project
+
+- 🛡️ **[PolicyKart](https://github.com/vatsalgajera-tech/policykart)** — Agent-centric Insurance Distribution & Management Platform built with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS v4**, and **PostgreSQL**.
+  - **3 Role Portals:** Admin, Insurance Agent, and Customer with `httpOnly` JWT auth (`jose`), Zod validation, email password reset, and live DB session checks.
+  - **End-to-End Lifecycle:** Eligibility-filtered `nanoid` policy links, SMTP email sharing, DB document storage (`BYTEA`), claims & query threads, automated commission/GST/TDS SQL view (`v_application_commissions`), CSV/PDF reporting, and Dark/Light theme.
 
 ---
 
@@ -15,7 +23,7 @@ Data Analyst | Data Scientist | Data Engineer | AI/ML Enthusiast
 ## Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -34,7 +42,7 @@ Data Analyst | Data Scientist | Data Engineer | AI/ML Enthusiast
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
 </p>
 
-## Data Analysis & Visualization 
+## Data Analysis & Visualization
 <p>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
@@ -44,15 +52,17 @@ Data Analyst | Data Scientist | Data Engineer | AI/ML Enthusiast
 
 ## Web Stacks
 <p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nodemailer-22B573?style=for-the-badge" />
   <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge" />
-
 </p>
 
 ## Databases
@@ -105,7 +115,6 @@ Data Analyst | Data Scientist | Data Engineer | AI/ML Enthusiast
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
-
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vatsalgajera-tech&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
