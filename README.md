@@ -10,14 +10,6 @@ Full-Stack Developer (Next.js &amp; PostgreSQL) | Data Scientist | Data Analyst 
 
 ---
 
-# 🚀 Featured Project
-
-- 🛡️ **[PolicyKart](https://github.com/vatsalgajera-tech/policykart)** — Agent-centric Insurance Distribution & Management Platform built with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS v4**, and **PostgreSQL**.
-  - **3 Role Portals:** Admin, Insurance Agent, and Customer with `httpOnly` JWT auth (`jose`), Zod validation, email password reset, and live DB session checks.
-  - **End-to-End Lifecycle:** Eligibility-filtered `nanoid` policy links, SMTP email sharing, DB document storage (`BYTEA`), claims & query threads, automated commission/GST/TDS SQL view (`v_application_commissions`), CSV/PDF reporting, and Dark/Light theme.
-
----
-
 # ⚡ Technologies & Tools
 
 ## Languages
