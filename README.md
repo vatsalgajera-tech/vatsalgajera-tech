@@ -77,17 +77,6 @@ Full-Stack Developer (Next.js &amp; PostgreSQL) | Data Scientist | Data Analyst 
 
 ---
 
-# 📊 Most Used Languages Across My Repositories
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=vatsalgajera-tech&layout=donut&theme=tokyonight&langs_count=10&hide_border=true&hide=html,css"
-    alt="Most Used Languages"
-  />
-</p>
-
----
-
 # 🤝 Connect With Me
 
 <p align="center">
